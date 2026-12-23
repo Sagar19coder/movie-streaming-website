@@ -38,7 +38,7 @@ body {
 }
 
 .logo span {
-    color: #e50914;
+    color: #09e50d;
 }
 
 .navbar nav {
@@ -55,7 +55,7 @@ body {
 
 .navbar nav a:hover,
 .navbar nav a.active {
-    color: #e50914;
+    color: #09e50d;
 }
 
 .nav-right {
@@ -72,7 +72,7 @@ body {
 .profile {
     width: 38px;
     height: 38px;
-    background-color: #e50914;
+    background-color: #09e50d;
     border-radius: 50%;
     display: flex;
     justify-content: center;
@@ -89,17 +89,6 @@ body {
     padding: 60px 8%;
 
     background:
-        linear-gradient(
-            90deg,
-            rgba(9, 11, 16, 1) 0%,
-            rgba(9, 11, 16, 0.85) 35%,
-            rgba(9, 11, 16, 0.1) 100%
-        ),
-        linear-gradient(
-            0deg,
-            #090b10 0%,
-            transparent 35%
-        ),
         url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=1800");
 
     background-size: cover;
@@ -111,7 +100,7 @@ body {
 }
 
 .tag {
-    background-color: #e50914;
+    background-color: #09e50d;
     padding: 8px 16px;
     border-radius: 5px;
     font-size: 11px;
@@ -162,12 +151,12 @@ body {
 }
 
 .watch-btn {
-    background-color: #e50914;
+    background-color: #09e50d;
     color: white;
 }
 
 .watch-btn:hover {
-    background-color: #b80710;
+    background-color: #07c20a;
     transform: translateY(-3px);
 }
 
@@ -207,7 +196,7 @@ body {
 
 .section-heading a {
     text-decoration: none;
-    color: #e50914;
+    color: #09e50d;
     font-size: 13px;
 }
 
@@ -219,7 +208,7 @@ body {
     overflow-x: auto;
     padding-bottom: 15px;
     scrollbar-width: thin;
-    scrollbar-color: #e50914 #181b24;
+    scrollbar-color: #09e50d #181b24;
 }
 
 .movie-card {
@@ -292,7 +281,7 @@ body {
     display: inline-block;
     text-decoration: none;
     color: white;
-    background-color: #e50914;
+    background-color: #09e50d;
     padding: 12px 25px;
     border-radius: 5px;
     font-size: 13px;
